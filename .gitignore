@@ -1,0 +1,44 @@
+﻿# ========== STM32CubeMX ==========
+*.ioc.bak
+*.ioc~
+.MX/
+mxbackup/
+
+# ========== Keil MDK-ARM ==========
+*.uvgui*
+*.axf
+*.o
+*.d
+*.crf
+*.dep
+*.tra
+*.lnp
+*.htm
+*.map
+*.lst
+*.build_log.htm
+MDK-ARM/*/
+Debug/
+build/
+RTE/
+
+# 固件 hex 保留；不想提交就放开下面两行
+# *.hex
+# *.elf
+
+# ========== STM32CubeIDE ==========
+*/Debug/
+*/Release/
+.metadata/
+.cproject
+.project
+.settings/
+# *.launch
+
+# ========== 通用杂项 ==========
+*.log
+*.swp
+*~
+.DS_Store
+__pycache__/
+*.py[cod]
