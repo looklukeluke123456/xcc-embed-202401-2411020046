@@ -1,0 +1,27 @@
+# Keil / MDK
+Objects/
+Listings/
+*.uvguix.*
+*.scvd
+*.log
+*.dep
+*.htm
+*.lnp
+*.map
+*.lst
+*.crf
+*.o
+*.d
+*.axf
+*.bak
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+env/
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
